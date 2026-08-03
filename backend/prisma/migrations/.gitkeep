@@ -1,0 +1,2 @@
+# Prisma migrations directory
+# Run: npx prisma migrate dev --name init
